@@ -1,0 +1,7 @@
+services:
+  xqr-gen:
+    build: .
+    stdin_open: true
+    tty: true
+    volumes:
+      - ./output:/app/output
